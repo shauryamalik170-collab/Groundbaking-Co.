@@ -1,0 +1,6 @@
+{
+  "name": "The Groundbaking Co.",
+  "description": "Indore's original New York-style pizzeria serving giant 12\", 16\", and 20\" pies, weekend-only Neapolitan sourdough pizzas, and handcrafted baked cheesecakes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
